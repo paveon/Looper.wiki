@@ -76,7 +76,7 @@ Looper is [MIT-licensed](https://github.com/paveon/looper/blob/looper-develop/LI
 
 # Major Versions
 * The initial version 1.0 of Looper created within the ECSEL project AQUAS
-is available at: PLACEHOLDER
+is available at: https://github.com/paveon/paveon.github.io/raw/master/Looper-v1.0.0.zip
 * The current version is available through the GitHub repository: https://github.com/paveon/Looper
 
 # Acknowledgements
