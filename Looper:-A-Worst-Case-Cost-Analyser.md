@@ -74,8 +74,15 @@ how to use Infer, please use `infer --help` or refer to the [**Facebook Infer**]
 # License
 Looper is [MIT-licensed](https://github.com/paveon/looper/blob/looper-develop/LICENSE).
 
+# Major Versions
+* The initial version 1.0 of Looper created within the ECSEL project AQUAS
+is available at: PLACEHOLDER
+* The current version is available through the GitHub repository: https://github.com/paveon/Looper
+
 # Acknowledgements
-Development of this tool has been supported by AQUAS project (Aggregated Quality Assurance for Systems, [https://aquas-project.eu](https://aquas-project.eu)). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No 737475. This Joint Undertaking receives support from the European Union’s Horizon 2020 research and innovation programme and Spain, France, United Kingdom, Austria, Italy, Czech Republic, Germany.
+Development of this tool has been supported by the Arrowhead Tools project (https://www.arrowhead.eu/arrowheadtools). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No 826452. This Joint Undertaking receives support from the European Union’s Horizon 2020 research and innovation programme and multiple EU countries, including the Czech Republic.
+
+Development of this tool has been supported by the AQUAS project (Aggregated Quality Assurance for Systems, [https://aquas-project.eu](https://aquas-project.eu)). This project has received funding from the Electronic Component Systems for European Leadership Joint Undertaking under grant agreement No 737475. This Joint Undertaking receives support from the European Union’s Horizon 2020 research and innovation programme and Spain, France, United Kingdom, Austria, Italy, Czech Republic, Germany.
 
 This tool as well as the information provided on this web page reflects only the author’s view and ECSEL JU is not responsible for any use that may be made of the information it contains.
 
